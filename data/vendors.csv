@@ -1,0 +1,31 @@
+vendor_id,vendor_name,category,inherent_risk,relationship_status,performance_score,sla_compliance_pct,open_issues
+V001,Apex Cloud Services,Technology,High,Active,92,98,1.2
+V002,BluePeak Consulting,Consulting,Medium,Active,84,91,2.8
+V003,Cedar Facilities,Facilities,Low,Active,88,95,1.5
+V004,Delta Cybersecurity,Technology,High,Under Review,71,82,5.9
+V005,Evergreen Logistics,Logistics,Medium,Active,79,89,3.7
+V006,FinEdge Analytics,Technology,High,Active,96,97,0.8
+V007,Granite Office Systems,Facilities,Low,Active,86,92,2.1
+V008,Harbor HR Solutions,HR Services,Medium,Active,75,88,4.2
+V009,Ionix Network Partners,Technology,High,Active,90,94,1.7
+V010,Juniper Records Management,Business Services,Medium,Under Review,68,78,7.1
+V011,Northstar Technology,Business Services,Low,Active,82,82,2.2
+V012,Summit Consulting,Business Services,Low,Active,92,76,0.7
+V013,Pioneer Facilities,Consulting,Low,Active,77,97,5.4
+V014,Vertex Logistics,HR Services,Medium,Active,93,93,2.6
+V015,Cobalt HR Services,Technology,Low,Under Review,86,83,1.7
+V016,Meridian Business Services,Facilities,Low,Active,89,78,3.2
+V017,Sterling Technology,Facilities,High,Active,67,98,3.9
+V018,Oakridge Consulting,Technology,Medium,Active,83,95,5.1
+V019,Redwood Facilities,Facilities,High,Active,69,76,5.5
+V020,Silverline Logistics,Facilities,Low,Active,71,87,2.6
+V021,Northstar HR Services,Business Services,Medium,Active,88,86,2.1
+V022,Summit Business Services,Facilities,High,Active,75,92,6.0
+V023,Pioneer Technology,Consulting,Medium,Under Review,82,95,5.7
+V024,Vertex Consulting,Consulting,High,Active,68,82,6.7
+V025,Cobalt Facilities,Facilities,Medium,Active,69,81,7.3
+V026,Meridian Logistics,HR Services,High,Active,78,95,4.2
+V027,Sterling HR Services,Business Services,Medium,Active,81,79,2.3
+V028,Oakridge Business Services,HR Services,High,Active,92,93,3.5
+V029,Redwood Technology,Consulting,Low,Under Review,70,99,0.9
+V030,Silverline Consulting,Technology,Low,Active,92,94,1.0

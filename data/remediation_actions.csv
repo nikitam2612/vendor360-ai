@@ -1,0 +1,81 @@
+action_id,vendor_id,action_title,owner,priority,status,target_date,dependency
+RA001,V001,Resolve SLA reporting gap,S. Iyer,Critical,Completed,2026-12-31,Evidence submission
+RA002,V002,Complete annual due diligence,P. Kulkarni,High,Open,2027-01-24,None
+RA003,V003,Resolve SLA reporting gap,S. Iyer,Medium,Completed,2026-10-01,Risk approval
+RA004,V004,Refresh contract obligations register,A. Shah,Low,Blocked,2026-12-10,None
+RA005,V005,Refresh contract obligations register,A. Shah,High,In Progress,2027-01-29,Contract review
+RA006,V006,Complete annual due diligence,S. Iyer,High,In Progress,2026-11-25,None
+RA007,V007,Resolve SLA reporting gap,R. Mehta,Low,Completed,2027-01-24,Evidence submission
+RA008,V008,Refresh contract obligations register,R. Mehta,Medium,Blocked,2027-01-08,Contract review
+RA009,V009,Close audit finding,A. Shah,Medium,In Progress,2027-01-11,Evidence submission
+RA010,V010,Validate access review evidence,R. Mehta,High,Blocked,2027-01-09,Contract review
+RA011,V011,Close audit finding,A. Shah,Critical,Open,2027-01-09,Contract review
+RA012,V012,Update business continuity evidence,S. Iyer,Medium,Blocked,2026-10-26,Contract review
+RA013,V013,Close audit finding,S. Iyer,High,In Progress,2026-10-04,None
+RA014,V014,Update business continuity evidence,N. Rao,Critical,Completed,2027-01-07,Evidence submission
+RA015,V015,Complete annual due diligence,S. Iyer,Medium,Open,2027-01-29,Evidence submission
+RA016,V016,Refresh contract obligations register,P. Kulkarni,High,Open,2026-10-05,Evidence submission
+RA017,V017,Close audit finding,N. Rao,Medium,Open,2026-11-25,Evidence submission
+RA018,V018,Complete annual due diligence,N. Rao,Medium,Blocked,2026-10-06,Evidence submission
+RA019,V019,Validate access review evidence,S. Iyer,High,Open,2026-11-25,None
+RA020,V020,Refresh contract obligations register,S. Iyer,Critical,Completed,2027-01-01,Evidence submission
+RA021,V021,Refresh contract obligations register,R. Mehta,Medium,Completed,2026-11-21,Risk approval
+RA022,V022,Validate access review evidence,R. Mehta,High,Blocked,2026-12-25,Risk approval
+RA023,V023,Update business continuity evidence,S. Iyer,Medium,Open,2026-12-10,Risk approval
+RA024,V024,Close audit finding,P. Kulkarni,Critical,Completed,2027-01-09,Contract review
+RA025,V025,Validate access review evidence,R. Mehta,Low,Blocked,2026-12-05,Evidence submission
+RA026,V026,Complete annual due diligence,R. Mehta,High,Completed,2026-12-05,Contract review
+RA027,V027,Resolve SLA reporting gap,A. Shah,Low,In Progress,2027-01-12,Contract review
+RA028,V028,Close audit finding,P. Kulkarni,Medium,Open,2026-11-30,Risk approval
+RA029,V029,Resolve SLA reporting gap,R. Mehta,Low,Blocked,2026-12-03,None
+RA030,V030,Resolve SLA reporting gap,R. Mehta,Critical,Blocked,2027-01-08,None
+RA031,V001,Complete annual due diligence,P. Kulkarni,Medium,In Progress,2026-12-11,Risk approval
+RA032,V002,Close audit finding,N. Rao,Critical,Completed,2026-12-25,Risk approval
+RA033,V003,Validate access review evidence,P. Kulkarni,Critical,In Progress,2027-01-23,Evidence submission
+RA034,V004,Validate access review evidence,S. Iyer,Critical,In Progress,2027-01-05,Contract review
+RA035,V005,Complete annual due diligence,S. Iyer,Medium,Blocked,2026-11-05,Evidence submission
+RA036,V006,Refresh contract obligations register,A. Shah,Medium,Completed,2026-11-12,Contract review
+RA037,V007,Validate access review evidence,R. Mehta,Medium,Blocked,2026-10-30,None
+RA038,V008,Update business continuity evidence,N. Rao,Critical,Blocked,2026-11-23,Risk approval
+RA039,V009,Close audit finding,P. Kulkarni,Low,In Progress,2026-10-08,Risk approval
+RA040,V010,Update business continuity evidence,S. Iyer,Critical,Open,2026-12-01,Risk approval
+RA041,V011,Close audit finding,R. Mehta,High,In Progress,2026-12-08,Risk approval
+RA042,V012,Close audit finding,S. Iyer,Critical,Open,2026-12-02,Contract review
+RA043,V013,Resolve SLA reporting gap,N. Rao,Low,Blocked,2027-01-16,Risk approval
+RA044,V014,Complete annual due diligence,P. Kulkarni,Medium,Open,2026-12-15,Risk approval
+RA045,V015,Update business continuity evidence,P. Kulkarni,High,Open,2026-10-24,Contract review
+RA046,V016,Update business continuity evidence,P. Kulkarni,High,Completed,2026-11-28,Risk approval
+RA047,V017,Close audit finding,A. Shah,Low,Open,2026-11-02,Evidence submission
+RA048,V018,Validate access review evidence,A. Shah,Low,Open,2026-10-29,Contract review
+RA049,V019,Refresh contract obligations register,R. Mehta,Medium,Open,2026-10-26,Contract review
+RA050,V020,Refresh contract obligations register,R. Mehta,Critical,Open,2026-11-30,Evidence submission
+RA051,V021,Resolve SLA reporting gap,N. Rao,Low,Completed,2027-01-07,Contract review
+RA052,V022,Refresh contract obligations register,A. Shah,High,Open,2026-11-09,Risk approval
+RA053,V023,Complete annual due diligence,N. Rao,Medium,In Progress,2026-11-20,None
+RA054,V024,Validate access review evidence,N. Rao,Low,Completed,2026-12-29,None
+RA055,V025,Validate access review evidence,S. Iyer,Low,Blocked,2026-11-14,Evidence submission
+RA056,V026,Close audit finding,A. Shah,Critical,Blocked,2026-10-02,Evidence submission
+RA057,V027,Validate access review evidence,R. Mehta,Critical,Blocked,2026-12-21,Contract review
+RA058,V028,Refresh contract obligations register,N. Rao,Critical,Completed,2027-01-02,Risk approval
+RA059,V029,Update business continuity evidence,R. Mehta,Low,Completed,2026-11-25,Evidence submission
+RA060,V030,Resolve SLA reporting gap,P. Kulkarni,Critical,Blocked,2027-01-21,Evidence submission
+RA061,V001,Update business continuity evidence,R. Mehta,Critical,Blocked,2026-10-04,Contract review
+RA062,V002,Update business continuity evidence,S. Iyer,High,Completed,2026-11-15,None
+RA063,V003,Complete annual due diligence,R. Mehta,Critical,In Progress,2026-12-06,Risk approval
+RA064,V004,Validate access review evidence,P. Kulkarni,Critical,In Progress,2026-12-11,Risk approval
+RA065,V005,Complete annual due diligence,S. Iyer,Medium,Open,2027-01-10,Risk approval
+RA066,V006,Update business continuity evidence,N. Rao,High,In Progress,2026-12-28,Risk approval
+RA067,V007,Close audit finding,N. Rao,High,Completed,2026-12-10,Evidence submission
+RA068,V008,Update business continuity evidence,S. Iyer,High,Blocked,2026-12-29,Contract review
+RA069,V009,Update business continuity evidence,A. Shah,Medium,In Progress,2026-10-16,Contract review
+RA070,V010,Update business continuity evidence,N. Rao,High,Blocked,2026-10-28,None
+RA071,V011,Update business continuity evidence,R. Mehta,High,In Progress,2027-01-15,Contract review
+RA072,V012,Validate access review evidence,N. Rao,Medium,Open,2026-11-08,Evidence submission
+RA073,V013,Refresh contract obligations register,S. Iyer,Medium,Open,2026-10-06,Risk approval
+RA074,V014,Refresh contract obligations register,S. Iyer,Critical,Open,2026-10-14,Risk approval
+RA075,V015,Resolve SLA reporting gap,A. Shah,High,Completed,2026-11-26,Risk approval
+RA076,V016,Close audit finding,P. Kulkarni,Low,Open,2026-10-15,None
+RA077,V017,Refresh contract obligations register,S. Iyer,Low,In Progress,2026-10-20,Contract review
+RA078,V018,Refresh contract obligations register,N. Rao,Medium,Blocked,2026-10-16,Risk approval
+RA079,V019,Update business continuity evidence,N. Rao,Critical,Blocked,2026-11-27,Evidence submission
+RA080,V020,Refresh contract obligations register,A. Shah,Medium,Open,2026-12-12,Contract review
